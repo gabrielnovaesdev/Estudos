@@ -1,22 +1,32 @@
 <div align="center">
 
-# Estudos de Algoritmos
+<img src=".github/readme/banner.svg" alt="Algoritmos: lógica de programação em Portugol" width="100%">
 
-**Exercícios de lógica de programação em pseudocódigo (Portugol), feitos no VisuAlg**
+<br>
 
-![VisuAlg](https://img.shields.io/badge/VisuAlg-3.0-4c1?style=flat-square)
-![Linguagem](https://img.shields.io/badge/Portugol-pseudoc%C3%B3digo-555?style=flat-square)
-![Período](https://img.shields.io/badge/2023%E2%80%932024-faculdade-555?style=flat-square)
+<p>Exercícios de <b>lógica de programação em Portugol</b>, do primeiro <code>se</code> até recursividade e vetores.</p>
+
+<img src="https://img.shields.io/badge/VisuAlg-3.0-1a1a1c?style=for-the-badge&labelColor=0b0b0c" alt="VisuAlg 3.0">
+<img src="https://img.shields.io/badge/Portugol-1a1a1c?style=for-the-badge" alt="Portugol">
+<img src="https://img.shields.io/badge/Faculdade-2023_e_2024-1a1a1c?style=for-the-badge&labelColor=0b0b0c" alt="Faculdade 2023 e 2024">
+
+<br>
+
+<sub>
+
+**[Sobre](#-sobre)** &nbsp;·&nbsp; **[Exercícios](#-exercícios)** &nbsp;·&nbsp; **[Rodando localmente](#-rodando-localmente)** &nbsp;·&nbsp; **[Aprendizados](#-aprendizados)**
+
+</sub>
 
 </div>
 
----
+<br>
 
-## Sobre
+## ◆ Sobre
 
 Registro dos exercícios das disciplinas de **Algoritmos 1 e 2**, no início da graduação em Análise e Desenvolvimento de Sistemas. Os programas vão de condicionais simples até recursividade e vetores, na ordem em que os conteúdos foram estudados.
 
-## Exercícios
+## ◆ Exercícios
 
 ### Algoritmos 1 (2023)
 
@@ -40,13 +50,13 @@ Registro dos exercícios das disciplinas de **Algoritmos 1 e 2**, no início da 
 | `Algoritmo 2 - Recursividade Fibonacci` | Calcula o n-ésimo termo de Fibonacci | Recursividade com duas chamadas |
 | `Algoritmos 2 - Vetores` | Lê três notas, mostra cada uma e calcula a média | Vetores e laço `para` |
 
-## Como executar
+## ◆ Rodando localmente
 
 1. Instale o [VisuAlg 3.0](https://visualg3.com.br/).
 2. Abra o arquivo desejado no VisuAlg. Os arquivos não têm extensão; se preferir, renomeie para `.alg`.
 3. Pressione **F9** para executar.
 
-## Aprendizados
+## ◆ Aprendizados
 
 - Estruturas de decisão (`se`, `escolha`) e de repetição (`para`, `enquanto`, `repita`)
 - Variáveis acumuladoras e contadoras
@@ -54,10 +64,12 @@ Registro dos exercícios das disciplinas de **Algoritmos 1 e 2**, no início da 
 - Recursividade e o caso base
 - Vetores e percurso com índices
 
+<br>
+
 ---
 
 <div align="center">
 
-Feito por <a href="https://github.com/gabrielnovaesdev">Gabriel Novaes</a> · Veja também os mesmos fundamentos em C no repositório <a href="https://github.com/gabrielnovaesdev/Estudos-C">Estudos-C</a>
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.vercel.app/">Portfólio</a></sub>
 
 </div>
